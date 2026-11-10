@@ -1,0 +1,101 @@
+/* FilterBooks.css */
+
+.filter-container {
+    text-align: center;
+    padding: 48px 20px 72px;
+    background: var(--surface);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.filter-books-page .bookshelf {
+    margin-top: 28px;
+}
+
+.filter-books-page .bookshelf-title {
+    margin: 0 0 28px;
+    padding-left: 0;
+    color: #f3c969;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: clamp(1.8rem, 4vw, 2.7rem);
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    line-height: 1.15;
+    text-align: center;
+}
+
+.filter-container h2 {
+    font-size: 1.8em;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+}
+
+.filter-form {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-inputs {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+.filter-inputs label {
+    font-weight: bold;
+    color: var(--text-secondary);
+}
+
+.filter-inputs select {
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    width: 180px;
+}
+
+.apply-filter-btn {
+    padding: 10px 20px;
+    font-size: 1.1em;
+    background-color: var(--success);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.apply-filter-btn:hover {
+    background-color: var(--success-hover);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .filter-container {
+        margin: 12px;
+        padding: 30px 14px 40px;
+    }
+
+    .filter-container h2 {
+        font-size: 1.45rem;
+    }
+
+    .filter-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .filter-inputs select {
+        width: 250px;
+    }
+
+    .apply-filter-btn {
+        width: 200px;
+    }
+}

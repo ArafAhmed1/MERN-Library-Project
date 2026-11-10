@@ -1,0 +1,139 @@
+.about-page {
+    font-family: 'Arial', sans-serif;
+    padding: 40px 20px;
+    background-color: var(--surface-muted);
+    color: var(--text-primary);
+  }
+  
+  .about-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .about-header h1 {
+    font-size: 48px;
+    color: var(--text-primary);
+  }
+  
+  .about-header p {
+    font-size: 18px;
+    color: var(--text-secondary);
+  }
+  
+  .about-section {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+  }
+  
+  .about-image img {
+    max-width: 400px;
+    border-radius: 8px;
+  }
+  
+  .about-info {
+    flex: 1;
+    margin-left: 40px;
+  }
+  
+  .about-info h2 {
+    font-size: 36px;
+    color: var(--text-primary);
+  }
+  
+  .about-info p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--text-secondary);
+  }
+  
+  .team-section {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  
+  .team-section h2 {
+    font-size: 36px;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+  }
+  
+  .team-members {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .team-member {
+    text-align: center;
+    max-width: 200px;
+  }
+  
+  .team-member img {
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    margin-bottom: 10px;
+  }
+  
+  .team-member h3 {
+    font-size: 22px;
+    color: var(--text-primary);
+  }
+  
+  .team-member p {
+    font-size: 16px;
+    color: #777;
+  }
+  
+  .about-footer {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 14px;
+    color: #777;
+  }
+  
+  .about-footer p {
+    margin: 0;
+  }
+
+  @media (max-width: 768px) {
+    .about-page {
+      padding: 28px 16px;
+    }
+
+    .about-header h1 {
+      font-size: clamp(2rem, 10vw, 3rem);
+    }
+
+    .about-section {
+      align-items: center;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .about-image img {
+      width: 100%;
+      max-width: 360px;
+    }
+
+    .about-info {
+      margin-left: 0;
+      text-align: center;
+    }
+
+    .about-info h2,
+    .team-section h2 {
+      font-size: clamp(1.7rem, 8vw, 2.3rem);
+    }
+
+    .about-info p {
+      font-size: 1rem;
+    }
+
+    .team-members {
+      flex-wrap: wrap;
+    }
+  }
+  

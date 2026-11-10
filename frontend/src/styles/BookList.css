@@ -1,0 +1,211 @@
+/* General Styling */
+.admin-container {
+    font-family: Arial, sans-serif;
+    background-color: var(--surface-muted);
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  
+.admin-container  h2 {
+    color: var(--text-primary);
+    text-align: center;
+    font-size: 40px;
+  }
+  
+.admin-container  h3 {
+    color: var(--text-secondary);
+    text-align: cener;
+  }
+  
+.admin-container  p {
+    font-size: 16px;
+    color: var(--text-secondary);
+    text-align: center;
+  }
+
+/* .add-book-description p {
+    font-size: 106px;
+    color: #777;
+    text-align: center;
+} */
+  
+  /* Add Book Section */
+  .add-book-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+  }
+  
+  .add-book-section p{
+    font-size: 25px;
+    color: var(--text-primary);
+  }
+
+  .add-book-page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .add-book-page-header p {
+    text-align: left;
+  }
+
+  .add-book-page .add-book-form label {
+    display: block;
+    margin-top: 12px;
+    color: #444;
+    font-weight: 600;
+  }
+
+  .add-book-page .add-book-form input,
+  .add-book-page .add-book-form textarea {
+    display: block;
+    margin: 6px 0 0;
+  }
+
+  .lookup-panel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    padding: 14px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: var(--text-primary);
+  }
+
+  .lookup-panel span {
+    flex: 1;
+    color: var(--text-secondary);
+  }
+
+  .add-book-page .cancel-button {
+    display: inline-block;
+    text-decoration: none;
+  }
+  
+  .add-book-button {
+    background-color: var(--success);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .add-book-button:hover {
+    background-color: var(--success-hover);
+  }
+  
+  /* Add Book Form Styling */
+  .add-book-form {
+    background-color: var(--surface);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+  }
+  
+  .add-book-form input,
+  .add-book-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+  }
+  
+  .add-book-form textarea {
+    resize: vertical;
+    height: 100px;
+  }
+  
+  .form-actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .save-button,
+  .cancel-button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .save-button {
+    background-color: var(--primary);
+    color: white;
+  }
+  
+  .save-button:hover {
+    background-color: var(--primary-hover);
+  }
+  
+  .cancel-button {
+    background-color: var(--danger);
+    color: white;
+  }
+  
+  .cancel-button:hover {
+    background-color: var(--danger-hover);
+  }
+  
+  /* Table Styling */
+  .book-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+  }
+  
+  .book-table th, .book-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+  }
+  
+  .book-table th {
+    background-color: var(--surface-muted);
+    color: var(--text-primary);
+  }
+  
+  .book-table td {
+    color: var(--text-primary);
+  }
+  
+  .delete-button-bookList {
+    background-color: var(--danger);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .delete-button-bookList:hover {
+    background-color: var(--danger-hover);
+  }
+
+  .edit-button-bookList {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 5px 19px;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
+    margin-right: 6px;
+    text-decoration: none;
+  }
+
+  .edit-button-bookList:hover {
+    background-color: var(--primary-hover);
+  }

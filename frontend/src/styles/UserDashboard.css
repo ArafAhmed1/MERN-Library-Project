@@ -1,0 +1,239 @@
+/* General Container Styling */
+.dashboard-container {
+  font-family: 'Arial', sans-serif;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: var(--surface-muted);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  color: var(--text-primary);
+}
+
+/* Header Styling */
+.dashboard-header {
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--accent);
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+
+.dashboard-header p {
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+/* Profile Info Styling */
+.profile-info {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.profile-info h2 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.profile-info p strong {
+  color: #495057;
+}
+
+/* Quick Navigation Styling */
+.quick-navigation {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.quick-navigation h2 {
+  font-size: 1.5rem;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.quick-navigation p {
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.quick-navigation button {
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.quick-navigation button:hover {
+  background-color: var(--primary-hover);
+}
+
+/* Button Styling */
+.button-edit-changepass {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 0;
+}
+
+.button-edit-changepass button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 10px;
+  font-size: 1rem;
+  background-color: var(--success);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.button-edit-changepass button:hover {
+  background-color: var(--success-hover);
+}
+
+/* Form Styling */
+.dashboard-container form {
+  margin: 20px 0;
+  padding: 20px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.dashboard-container form h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: var(--text-primary);
+}
+
+.dashboard-container form div {
+  margin-bottom: 15px;
+}
+
+.dashboard-container form label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.dashboard-container form input {
+  width: 100%;
+  padding: 8px;
+  font-size: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+}
+
+.dashboard-container form button {
+  margin-right: 10px;
+  padding: 8px 15px;
+  font-size: 1rem;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.dashboard-container form button:hover {
+  background-color: var(--primary-hover);
+}
+
+.dashboard-container form button[type="button"] {
+  background-color: #dc3545;
+}
+
+.dashboard-container form button[type="button"]:hover {
+  background-color: var(--danger-hover);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .dashboard-container {
+    padding: 15px;
+  }
+
+  .button-edit-changepass {
+    flex-direction: column;
+  }
+
+  .button-edit-changepass button {
+    margin: 5px 0;
+  }
+}
+
+/* Activity Overview */
+.activity-overview {
+  background-color: var(--surface);
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.activity-overview h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.activity-overview p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+/* Quick Navigation Styling */
+.quick-navigation {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.quick-navigation h2 {
+  font-size: 1.5rem;
+  color: #495057;
+  margin-bottom: 10px;
+}
+
+.quick-navigation p {
+  margin: 10px 0;
+  font-size: 1.2rem; /* Increase the font size of <p> elements */
+}
+
+/* Ensure buttons appear after <p> elements */
+.quick-navigation button {
+  display: block; /* Ensures buttons appear below <p> elements */
+  margin-top: 10px; /* Adds some space between the last <p> and the buttons */
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  padding: 6px 12px; /* Smaller padding for smaller buttons */
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.quick-navigation button:hover {
+  background-color: var(--primary-hover);
+}

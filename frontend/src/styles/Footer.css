@@ -1,0 +1,47 @@
+.footer {
+  position: relative;
+  margin-top: auto;
+  padding: 20px 20px 14px;
+  color: #dce8ed;
+  text-align: center;
+  background: #20354a;
+  border-top: 4px solid #3b6973;
+}
+
+.footer h5 {
+  margin-bottom: 10px;
+  color: #fff;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer .social-icons a {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  margin: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  color: #dce8ed !important;
+  transition: color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.footer .social-icons a:hover {
+  color: #20354a !important;
+  background-color: #f3c969;
+  transform: translateY(-3px);
+}
+
+.footer p {
+  margin: 14px 0 0;
+  color: #a9bdc8;
+  font-size: 0.85rem;
+}

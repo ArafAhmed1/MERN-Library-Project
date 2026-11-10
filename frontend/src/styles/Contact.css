@@ -1,0 +1,108 @@
+/* ContactUs.css */
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--surface-muted);
+  font-family: 'Roboto', sans-serif;
+  color: var(--text-primary);
+  padding: 20px;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.contact-header h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: var(--text-primary);
+}
+
+.contact-header p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+}
+
+.contact-team {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.contact-member {
+  background: var(--surface);
+  color: #333;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 20px;
+  width: 400px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-member img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+}
+
+.contact-member h3 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.contact-member p {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.contact-member a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-member a:hover {
+  color: var(--primary-hover);
+  text-decoration: underline;
+}
+
+.contact-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+  .contact-page {
+    padding: 28px 14px;
+  }
+
+  .contact-header {
+    margin-bottom: 24px;
+  }
+
+  .contact-header h1 {
+    font-size: clamp(2rem, 9vw, 2.5rem);
+  }
+
+  .contact-header p {
+    font-size: 1rem;
+  }
+
+  .contact-member {
+    width: min(100%, 400px);
+  }
+
+  .contact-member img {
+    width: min(220px, 75vw);
+    height: min(220px, 75vw);
+  }
+}

@@ -1,0 +1,255 @@
+/* BookDetails.css */
+.book-details-container {
+  display: flex;
+  flex-direction: column; /* Stack by default */
+  align-items: center;
+  font-family: Arial, sans-serif;
+  margin: 0 auto;
+  padding: 20px;
+  max-width: 1200px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.book-details-message {
+  text-align: center;
+  color: #28a745;
+  font-weight: bold;
+}
+
+.book-info-details {
+  display: flex;
+  justify-content: flex-start; /* Align items horizontally by default */
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 30px;
+  flex-wrap: nowrap; /* Prevent wrapping on large screens */
+}
+
+.book-cover-container {
+  width: 360px;
+  flex-shrink: 0;
+  margin-right: 20px;
+}
+
+.book-details-cover {
+  width: 100%; /* Ensure the image fills the container */
+  height: auto;
+  display: block;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.book-details-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-left: 5vw;
+}
+
+.book-title-details {
+  font-size: 36px;
+  color: var(--text-primary);
+  font-weight: bold;
+  margin-bottom: 0px;
+  /* text-align: center; */
+}
+
+.book-author-details {
+  font-size: 24px;
+  color: var(--text-secondary);
+  /* margin-bottom: 1000px; */
+}
+.book-meta p {
+  font-size: 18px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+.book-description {
+  margin-top: 20px;
+}
+
+.book-description h4 {
+  font-size: 22px;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.book-description p {
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  color: #fff;
+  background-color: var(--primary);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: var(--primary-hover);
+}
+
+.loading {
+  text-align: center;
+  font-size: 24px;
+  color: #888;
+}
+
+/* Media Queries for Responsiveness */
+
+/* Large screen */
+/* @media (max-width: ) { */
+.book-info-details {
+  flex-direction: row; /* Keep the image and details side by side */
+  gap: 20px;
+}
+
+/* } */
+
+/* Tablet/Medium Screens */
+@media (max-width: 768px) {
+  
+  .book-details-content {
+    padding-left: 0;
+  }
+  
+  .book-info-details {
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center content */
+  }
+
+  .book-cover-container {
+    width: 250px; /* Reduce cover size */
+  }
+  
+  .book-title-details {
+    font-size: 28px;
+  }
+  
+  .book-author-details {
+    font-size: 18px;
+  }
+  
+  .book-meta p {
+    font-size: 14px;
+  }
+  
+  .book-description h4 {
+    font-size: 16px;
+  }
+  
+  .book-description p {
+    font-size: 12px;
+  }
+  
+  .action-buttons {
+    flex-direction: column; /* Stack buttons vertically */
+    gap: 10px;
+  }
+}
+
+/* Small Screens (Mobile) */
+@media (max-width: 480px) {
+  
+  .book-details-content {
+    padding-left: 0;
+  }
+  .book-info-details {
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center content */
+  }
+  
+  .book-cover-container {
+    width: 220px; /* Further reduce cover size */
+  }
+  
+  .book-title-details {
+    font-size: 24px;
+  }
+  
+  .book-author-details {
+    font-size: 16px;
+  }
+  
+  .book-meta p {
+    font-size: 12px;
+  }
+  
+  .book-description h4 {
+    font-size: 14px;
+  }
+  
+  .book-description p {
+    font-size: 10px;
+  }
+  
+  .action-buttons .button {
+    width: 100%; /* Make buttons full width on very small screens */
+    padding: 12px 0;
+  }
+}
+
+.title-author-combo {
+  padding-bottom: 30px;
+}
+
+@media (max-width: 900px) {
+  .book-info-details {
+    max-width: 720px;
+  }
+
+  .book-cover-container {
+    width: 280px;
+  }
+
+  .book-details-content {
+    padding-left: 2vw;
+  }
+}
+
+@media (max-width: 560px) {
+  .book-details-container {
+    margin: 12px;
+    padding: 16px 12px;
+  }
+
+  .book-cover-container {
+    width: min(100%, 240px);
+    margin-right: 0;
+  }
+
+  .book-title-details {
+    font-size: clamp(1.7rem, 9vw, 2.2rem);
+    text-align: center;
+  }
+
+  .book-author-details,
+  .book-meta p,
+  .book-description p {
+    text-align: center;
+  }
+
+  .book-description p {
+    font-size: 0.95rem;
+  }
+}

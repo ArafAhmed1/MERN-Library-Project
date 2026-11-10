@@ -1,0 +1,123 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+  min-height: 76px;
+  padding: 10px clamp(16px, 4vw, 56px);
+  background: linear-gradient(110deg, #20354a, #2f5266);
+  box-shadow: 0 4px 16px rgba(38, 54, 72, 0.2);
+}
+
+.navbar > .container {
+  max-width: 1400px;
+}
+
+.navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 8px 0;
+  color: #fff;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.navbar-brand:hover {
+  color: #f3c969;
+}
+
+.navbar-nav {
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-item {
+  margin-left: 0;
+}
+
+.nav-link,
+.navbar-dark .navbar-nav .nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #e6edf4;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.nav-link:hover,
+.navbar-dark .navbar-nav .nav-link:hover,
+.nav-link:focus {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  transform: none;
+}
+
+.navbar-toggler {
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 3px rgba(243, 201, 105, 0.3);
+}
+
+.dropdown-menu {
+  min-width: 205px;
+  margin-top: 8px;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow-lg);
+}
+
+.dropdown-item {
+  padding: 9px 11px;
+  border-radius: 7px;
+  color: var(--text-primary);
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  color: var(--text-primary);
+  background: var(--accent-soft);
+}
+
+@media (max-width: 992px) {
+  .navbar-collapse {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 12px;
+    background: rgba(20, 38, 54, 0.96);
+  }
+
+  .navbar-nav {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 480px) {
+  .navbar {
+    min-height: 66px;
+    padding: 8px 12px;
+  }
+
+  .navbar-brand {
+    font-size: 1.25rem;
+  }
+
+  .navbar-collapse {
+    max-height: calc(100vh - 78px);
+    overflow-y: auto;
+  }
+
+  .nav-link,
+  .navbar-dark .navbar-nav .nav-link {
+    padding: 9px 10px;
+    font-size: 0.9rem;
+  }
+}
