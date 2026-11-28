@@ -199,6 +199,7 @@
   padding: 10px;
   background: #f8f2e7;
   box-shadow: 0 14px 35px rgba(0,0,0,.4);
+  cursor: pointer;
 }
 
 .page-sheet canvas {
@@ -232,13 +233,22 @@
   cursor: not-allowed;
 }
 
-.page-turning .page-sheet:first-of-type {
-  animation: page-turn .42s ease both;
+.page-turning-forward .page-sheet:first-of-type {
+  animation: page-turn-forward .42s ease both;
   transform-origin: right center;
 }
 
-@keyframes page-turn {
-  45% { transform: rotateY(-16deg) translateX(8px); }
+.page-turning-backward .page-sheet:first-of-type {
+  animation: page-turn-backward .42s ease both;
+  transform-origin: right center;
+}
+
+@keyframes page-turn-forward {
+  45% { transform: rotateY(-14deg) translateX(-10px); }
+}
+
+@keyframes page-turn-backward {
+  45% { transform: rotateY(14deg) translateX(10px); }
 }
 
 .reader-controls {

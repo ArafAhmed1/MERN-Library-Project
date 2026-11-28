@@ -50,6 +50,7 @@ const App = () => {
           {/* Public Routes */}
           <Route path="/" element={<HomePage />} />
           <Route path="/allbooks" element={<AllBooks />} />
+          <Route path="/book/:id" element={<PdfReader />} />
           <Route path="/book/:id/details" element={<BookDetails />} />
           <Route path="/login" element={<LoginScreen />} />
           <Route path="/register" element={<RegisterScreen />} />
@@ -59,7 +60,6 @@ const App = () => {
 
           {/* User Protected Routes */}
           <Route element={<PrivateRoute />}>
-            <Route path="/book/:id" element={<PdfReader />} />
             <Route path="/profile" element={<UserDashboard />} />
             <Route path="/history" element={<BorrowingScreen />} />
             <Route path="/returnBook" element={<UserReturnBook />} />

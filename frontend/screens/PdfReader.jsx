@@ -21,10 +21,12 @@ const PdfReader = () => {
   const [fontScale, setFontScale] = useState(1);
   const [error, setError] = useState("");
   const [isTurning, setIsTurning] = useState(false);
+  const [turnDirection, setTurnDirection] = useState(1);
   const [isFinished, setIsFinished] = useState(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const bookFrameRef = useRef(null);
   const touchStartX = useRef(null);
+  const didSwipeRef = useRef(false);
 
   const { userInfo } = useSelector((state) => state.auth);
 
@@ -116,6 +118,7 @@ const PdfReader = () => {
     const nextPage = Math.min(Math.max(pageNumber + direction * step, 1), pageCount);
     if (nextPage === pageNumber || isTurning) return;
 
+    setTurnDirection(direction);
     setIsTurning(true);
     setPageNumber(nextPage);
     window.setTimeout(() => setIsTurning(false), 420);
@@ -150,8 +153,19 @@ const PdfReader = () => {
   const handleTouchEnd = (event) => {
     if (touchStartX.current === null) return;
     const distance = event.changedTouches[0].clientX - touchStartX.current;
-    if (Math.abs(distance) > 45) changePages(distance < 0 ? 1 : -1);
+    if (Math.abs(distance) > 45) {
+      didSwipeRef.current = true;
+      changePages(distance < 0 ? 1 : -1);
+      window.setTimeout(() => {
+        didSwipeRef.current = false;
+      }, 450);
+    }
     touchStartX.current = null;
+  };
+
+  const handlePageClick = (event) => {
+    if (didSwipeRef.current) return;
+    changePages(event.clientX < window.innerWidth / 2 ? -1 : 1);
   };
 
   const handleBorrowRequest = async () => {
@@ -246,7 +260,7 @@ const PdfReader = () => {
               }}
               loading={<p className="reader-status">Opening your book...</p>}
               error={<p className="reader-status">{error || "Unable to load this book."}</p>}
-              className={`book-pages ${isTurning ? "page-turning" : ""}`}
+              className={`book-pages ${isTurning ? `page-turning page-turning-${turnDirection > 0 ? "forward" : "backward"}` : ""}`}
             >
               <div className="book-page-spread">
                 <button
@@ -257,12 +271,12 @@ const PdfReader = () => {
                 >
                   ‹
                 </button>
-                <div className="page-sheet">
+                <div className="page-sheet" onClick={handlePageClick}>
                   <Page pageNumber={pageNumber} width={pageWidth} renderTextLayer={false} renderAnnotationLayer={false} />
                   <span className="page-number">{pageNumber}</span>
                 </div>
                 {pageNumber + 1 <= pageCount && (
-                  <div className="page-sheet">
+                  <div className="page-sheet" onClick={handlePageClick}>
                     <Page pageNumber={pageNumber + 1} width={pageWidth} renderTextLayer={false} renderAnnotationLayer={false} />
                     <span className="page-number">{pageNumber + 1}</span>
                   </div>
